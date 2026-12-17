@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Финансы</string>
+    <string name="widget_2x2_name">Финансы (2×2)</string>
+    <string name="widget_2x4_name">Финансы (2×4)</string>
+</resources>
